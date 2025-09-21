@@ -26,7 +26,7 @@ const server = http.createServer((req, res) =>{
 
 })
 
- 
+
 
 server.listen(6000, ()=> {
     console.log("Server listening to port: 6000")
